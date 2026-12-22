@@ -1,4 +1,3 @@
-README.md
 # MNIST100 Dataset Classification using ResNet18
 
 ## Overview
