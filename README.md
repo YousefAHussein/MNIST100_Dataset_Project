@@ -79,12 +79,12 @@ Validation and test datasets are evaluated without augmentation.
 
 ## Results
 
-Evaluation metrics include:
+Evaluation metrics (evaluated on 100,000 unseen test pairs using `best_model.pth`):
 
-- Accuracy : 0.9812
-- Precision: 0.9813
-- Recall   : 0.9812
-- F1 Score : 0.9812
+- Accuracy : 0.9893
+- Precision: 0.9893
+- Recall   : 0.9893
+- F1 Score : 0.9893
 - Classification Report
 - Confusion Matrix
 
@@ -101,6 +101,9 @@ Example prediction visualization:
 MNIST100_Dataset_Project/
 │
 ├── MNIST_Dataset_Project.ipynb
+├── model.py
+├── app.py
+├── requirements.txt
 ├── README.md
 ├── .gitignore
 └── data/
@@ -143,11 +146,31 @@ If the dataset files do not exist, they will be generated automatically and save
 
 ---
 
+## Interactive Demo
+
+Run the interactive FastAPI + HTML5 Canvas web demo locally (or deploy it to Hugging Face Spaces):
+
+1. Download [`best_model.pth`](https://github.com/YousefAHussein/MNIST100_Dataset_Project/releases/download/v1.0/best_model.pth) from the [v1.0 Release](https://github.com/YousefAHussein/MNIST100_Dataset_Project/releases/tag/v1.0) and place it in the project root directory.
+2. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Launch the demo:
+
+```bash
+python app.py
+```
+
+4. Open `http://127.0.0.1:7860` in your browser.
+
+---
+
 ## Future Improvements
 
 - Better data augmentation strategies
 - Learning rate scheduling
-- Early stopping
 - Mixed precision training
 - Hyperparameter tuning
 
